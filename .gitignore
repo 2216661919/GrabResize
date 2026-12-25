@@ -1,0 +1,9 @@
+/out/
+*.exe
+*.pdb
+*.user
+.vs/
+*.zip
+*.log
+Thumbs.db
+Desktop.ini
